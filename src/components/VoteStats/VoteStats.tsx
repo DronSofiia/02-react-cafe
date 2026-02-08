@@ -8,7 +8,7 @@ interface VoteStatsProps{
     positiveRate: number;
 }
 
-function VoteStatus({ votes, totalVotes, positiveRate }: VoteStatsProps) {
+function VoteStats({ votes, totalVotes, positiveRate }: VoteStatsProps) {
     
     return (  <div className={styles.container}>
         <p className={styles.stat}>Good: <strong>{ votes.good}</strong></p>
@@ -20,4 +20,4 @@ function VoteStatus({ votes, totalVotes, positiveRate }: VoteStatsProps) {
   
 }
 
-export default VoteStatus;
+export default VoteStats;
